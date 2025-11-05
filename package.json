@@ -1,0 +1,30 @@
+{
+  "name": "puppeteer-back",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/askete/puppeteer-back.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/askete/puppeteer-back/issues"
+  },
+  "homepage": "https://github.com/askete/puppeteer-back#readme",
+  "dependencies": {
+    "@sparticuz/chromium": "^141.0.0",
+    "aws-sdk": "^2.1692.0",
+    "puppeteer-core": "^24.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}
